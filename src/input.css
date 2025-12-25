@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Fonts */
+@font-face {
+  font-family: 'UbuntuBold';
+  src: url('./fonts/Ubuntu-Bold.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'UbuntuMedium';
+  src: url('./fonts/Ubuntu-Medium.ttf') format('truetype');
+}
+
+@font-face {
+  font-family: 'UbuntuRegular';
+  src: url('./fonts/Ubuntu-Regular.ttf') format('truetype');
+}
